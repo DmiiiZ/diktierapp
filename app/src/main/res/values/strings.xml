@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Diktat</string>
+    <string name="hint">Tippe auf „Sprechen“ und leg los …</string>
+    <string name="mic_start">🎤  Sprechen</string>
+    <string name="mic_stop">⏹  Stopp</string>
+    <string name="copy">Kopieren</string>
+    <string name="share">Teilen</string>
+    <string name="read_aloud">Vorlesen</string>
+    <string name="clear">Löschen</string>
+</resources>

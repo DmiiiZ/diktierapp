@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Folgt automatisch dem hellen/dunklen Modus des Handys -->
+    <style name="AppTheme" parent="android:Theme.DeviceDefault.DayNight" />
+
+    <color name="icon_bg">#E8505B</color>
+</resources>
